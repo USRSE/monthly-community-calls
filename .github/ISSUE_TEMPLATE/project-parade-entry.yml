@@ -1,0 +1,42 @@
+name: Project parade entry
+description: Offer a short demo of a project or tool for a Project Parade call.
+labels: ["0/proposed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project Parades are a series of 3–5 minute demos of projects RSEs build and use.
+        The best entries show what the project does for research software work and what others can take away from it, whether or not they adopt the tool.
+
+        Put the project name in the title above.
+  - type: input
+    id: link
+    attributes:
+      label: Project link
+      description: Homepage, repository or docs.
+    validations:
+      required: true
+  - type: textarea
+    id: takeaway
+    attributes:
+      label: What would you show, and what would an RSE take away?
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: Is it open source or free to use?
+      options:
+        - "Yes"
+        - Free tier
+        - Commercial
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: presenter
+    attributes:
+      label: Presenter
+      description: Who would give the demo, if you know.
+    validations:
+      required: false
