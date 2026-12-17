@@ -7,6 +7,12 @@ body:
       value: |
         Thanks for suggesting a topic! Put the topic in the title above.
         Upvote topics you'd like to see with a 👍 reaction.
+  - type: markdown
+    attributes:
+      value: |
+        **Want to show a specific tool or project?**
+        Short demos fit best in a Project Parade call. Please use the *Project parade entry* form instead.
+        Topics here are broader themes that several people could speak to.
   - type: textarea
     id: description
     attributes:
