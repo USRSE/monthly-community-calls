@@ -1,0 +1,23 @@
+name: Suggest a call topic
+description: Propose a theme for a US-RSE monthly community call.
+labels: ["0/proposed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a topic! Put the topic in the title above.
+        Upvote topics you'd like to see with a 👍 reaction.
+  - type: textarea
+    id: description
+    attributes:
+      label: What would the call cover?
+      description: The questions, problems or practices to discuss, and why they matter to RSEs.
+    validations:
+      required: true
+  - type: textarea
+    id: speakers
+    attributes:
+      label: Possible speakers
+      description: People or projects who could present or lead a breakout, including yourself.
+    validations:
+      required: false
