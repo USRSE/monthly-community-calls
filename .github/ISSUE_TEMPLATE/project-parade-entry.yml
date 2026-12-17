@@ -1,6 +1,6 @@
 name: Project parade entry
 description: Offer a short demo of a project or tool for a Project Parade call.
-labels: ["0/proposed", "project parade"]
+labels: ["project parade"]
 body:
   - type: markdown
     attributes:
