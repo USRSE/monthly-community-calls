@@ -11,7 +11,7 @@ body:
     attributes:
       value: |
         **Want to show a specific tool or project?**
-        Short demos fit best in a Project Showcase call. Please use the *Project showcase entry* form instead.
+        Short demos fit best in a Project Parade call. Please use the *Project showcase entry* form instead.
         Topics here are broader themes that several people could speak to.
   - type: textarea
     id: description

@@ -1,11 +1,11 @@
 name: Project showcase entry
-description: Offer a short demo of a project or tool for a Project Showcase call.
+description: Offer a short demo of a project or tool for inclusion in our next Project Parade.
 labels: ["project showcase"]
 body:
   - type: markdown
     attributes:
       value: |
-        Project Showcases are a series of 3–5 minute demos of projects RSEs build and use.
+        Project Parades are calls with a series of 3–5 minute demos of projects RSEs build and use.
         The best entries show what the project does for research software work and what others can take away from it, whether or not they adopt the tool.
 
         Put the project name in the title above.
